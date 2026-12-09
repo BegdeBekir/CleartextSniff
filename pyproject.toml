@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleartextsniff"
+version = "1.0.0"
+description = "The finding everyone believes is solved: passwords still cross internal networks in clear text — scanners mailing over SMTP AUTH, backup jobs on FTP, printers on HTTP Basic, applications binding to LDAP on 389. CleartextSniff listens (or reads your pcap), reassembles the streams and shows which logins anyone on the path can read. It sends nothing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "sniffer", "pcap", "cleartext", "credentials", "passive", "ftp", "telnet", "ldap"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/CleartextSniff"
+Issues = "https://github.com/BegdeBekir/CleartextSniff/issues"
+
+[project.scripts]
+cleartextsniff = "cleartextsniff.cli:main"
+
+[tool.setuptools]
+packages = ["cleartextsniff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
