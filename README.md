@@ -4,6 +4,10 @@
 
 **The finding everyone believes is solved: passwords still cross internal networks in clear text — scanners mailing over SMTP AUTH, backup jobs on FTP, printers on HTTP Basic, applications binding to LDAP on 389. CleartextSniff listens (or reads your pcap), reassembles the streams and shows which logins anyone on the path can read. It sends nothing.**
 
+![CleartextSniff — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 CleartextSniff reads frames from an interface (Linux, `AF_PACKET`) or from a pcap / pcapng file — from a SPAN /
 mirror port, a hub, a Wireshark or tcpdump capture made elsewhere — reassembles TCP streams (out of order,
 retransmitted and overlapping segments handled) and parses the client side of each:

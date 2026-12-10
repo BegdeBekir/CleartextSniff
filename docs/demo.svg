@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="798" height="528" viewBox="0 0 798 528" role="img" aria-label="cleartextsniff — network lab capture">
+<rect width="798" height="528" rx="10" fill="#0d1117"/>
+<rect width="798" height="30" rx="10" fill="#161b22"/><rect y="20" width="798" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="399" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">cleartextsniff — network lab capture</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">cleartextsniff --pcap lab_cleartext.pcap</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">PROTOCOL  SERVER       PORT  CLIENTS  SEEN</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">--------  -----------  ----  -------  ----------------------------------------------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">FTP       10.77.0.100  21    1        backup:B*********! (11 chars); anonymous login</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">HTTP      10.77.0.100  8081  1        admin:P******! (8 chars); svc_web:S*******5 (9 chars)</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">IMAP      10.77.0.100  143   1        helpdesk:H********9 (10 chars)</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">LDAP      10.77.0.100  389   1        CN=svc_ldap,CN=Users,DC=lab,DC=local:L********7 (10 chars)</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">POP3      10.77.0.100  110   1        j.smith:W********4 (10 chars)</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">SMTP      10.77.0.100  25    1        scanner@lab.local:S***********1 (13 chars)</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">SNMP      10.77.0.100  161   1        community n******d (8 chars) (v2c)</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">TFTP      10.77.0.100  69    1        read c2960-confg</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">Telnet    10.77.0.100  23    1        root:t*****3 (7 chars)</tspan></text>
+<text x="20" y="305"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET            FINDING</tspan></text>
+<text x="20" y="323"><tspan fill="#484f58">--------  ----------------  --------------------------------------------------------------------</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:21    FTP credentials in clear text: backup</tspan></text>
+<text x="20" y="359"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:23    Telnet credentials in clear text: root</tspan></text>
+<text x="20" y="377"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:25    SMTP credentials in clear text: scanner@lab.local</tspan></text>
+<text x="20" y="395"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:110   POP3 credentials in clear text: j.smith</tspan></text>
+<text x="20" y="413"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:143   IMAP credentials in clear text: helpdesk</tspan></text>
+<text x="20" y="431"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:161   SNMP v2c community in clear text</tspan></text>
+<text x="20" y="449"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:389   LDAP credentials in clear text: CN=svc_ldap,CN=Users,DC=lab,DC=local</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:8081  HTTP credentials in clear text: admin</tspan></text>
+<text x="20" y="485"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.100:8081  HTTP credentials in clear text: svc_web</tspan></text>
+<text x="20" y="503"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.100:69    TFTP session in clear text</tspan></text>
+</g>
+</svg>
